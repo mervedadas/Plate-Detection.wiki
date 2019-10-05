@@ -14,3 +14,28 @@ A grub-cut algorithm was applied to the image to define a certain portion of the
 Then, I implemented the function in the **OpenCV library**, which is used to find contours. To find the rectangle, I used another function in the OpenCV library that works with the **Douglas Peucker algorithm**.
 Finally, the license plate was detected and cropped.
 
+**At Daylight**
+
+
+First, the image was resized and converted to grayscale. Noises were removed by applying the median filter. Then, the above-mentioned steps were performed. 
+
+![at Daylight](https://github.com/mervedadas/Plate-Detection/blob/master/wiki/atDaylight.jpg)
+
+**At Night**
+
+
+First the image was resized and convert gray scale. Then, special kernel was determined to give an average filter. 
+After that, the mean filter was applied for blurring and dilation for joining broken parts of a plate. Then, the above-mentioned steps were performed. 
+
+![at Night](https://github.com/mervedadas/Plate-Detection/blob/master/wiki/atNight.jpg)
+
+
+**With highlight**
+
+
+The image was resized and converted grayscale. Then, the above-mentioned steps were performed. 
+
+![with Highlight](https://github.com/mervedadas/Plate-Detection/blob/master/wiki/withHighlight.jpg)
+
+
+
